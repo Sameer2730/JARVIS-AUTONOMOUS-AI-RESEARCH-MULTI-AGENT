@@ -3,24 +3,21 @@
 ## Project Overview
 An AI engineering project focused on autonomous research workflows, multi-agent collaboration, and intelligent task execution.
 
-## Core Learning Areas
-- Python engineering
-- LLM integration
+## Core Technologies
+- Python
+- LLM Engineering
 - Agentic AI
-- Multi-agent orchestration
-- Tool calling
-- MCP integration
-- Testing and evaluation
-- Reliability and observability
+- Multi-Agent Systems
+- RAG
+- MCP
+- Testing and Evaluation
 
-## Engineering Standards
-- Modular architecture
-- Clean, maintainable code
-- Meaningful Git commits
-- Automated testing
-- Documentation
+## Engineering Goals
+- Build reliable AI agents
+- Integrate external tools
+- Implement multi-agent workflows
+- Test and evaluate AI outputs
+- Document engineering decisions
 
 ## Development Status
-Repository setup and initial documentation.
-
-This project is part of the JARVIS 90-day AI Engineering roadmap.
+Initial repository setup.
